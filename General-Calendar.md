@@ -1,4 +1,4 @@
-The general calendar of the courses __will be made available here when ready__.
+The general calendar of the courses __is provided below__ (or will be made available here when ready).
 
 __The courses are planned to be run in Jan-March 2023 as drafted below__
 
