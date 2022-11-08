@@ -14,5 +14,55 @@ __The courses are planned to be run in Jan-March 2023 as drafted below__
 
 - SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
   - Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
-  - Module 2, 20h (14h lectures, 6h practicum), 3 weeks,  
+  - Module 2, 20h (14h lectures, 6h practicum), 3 weeks  
 
+
+Tentative preliminary schedule
+
+__AS__
+| Class| Day  | Date   | Time  | Topic   | Lecturer   |
+|---|---|---|---|---|---|
+| 1 | MON | 09/01/23  | 10:00-12:00  | Introduction  |             |
+| 2 | WED | 11/01/23  | 16:00-18:00  |               | Bertarelli  |  
+| 3 | THU | 12/01/23  | 16:00-18:00  |               | Bertarelli  |
+| 4 | MON | 16/01/23  | 16:00-18:00  |               | Bertarelli  |
+| 5 | WED | 18/01/23  | 16:00-18:00  |               | Bertarelli  |
+| 6 | FRI | 20/01/23  | 16:30-18:30  |               | Bertarelli  |
+| 7 | MON | 23/01/23  | 16:00-18:00  |               | Seghieri  |
+| 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri  |
+| 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri  |
+
+__PDAI 1__
+| Class| Day  | Date   | Time  | Topic   | Lecturer   |
+|---|---|---|---|---|---|
+| 1 | MON | 09/01/23  | 15:00-17:00  | Introduction  |             |
+| 2 | TUE | 10/01/23  | 15:30-18:30  |   | |
+| 3 | FRI | 13/01/23  | 14:00-17:00  |   | |
+| 4 | TUE | 17/01/23  | 15:30-18:30  |   | |
+| 5 | FRI | 20/01/23  | 13:30-17:30  |   | |
+| 6 | TUE | 24/01/23  | 14:00-17:00  |   | |
+| 6 | MON | 30/01/23  | 14:00-17:00  |   | |
+
+
+
+__PDAI 2__
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
+__SLLD 1__
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+__SLLD 2__
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
