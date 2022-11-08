@@ -1,6 +1,6 @@
 The general calendar of the courses __is provided below__ (or will be made available here when ready).
 
-__The courses are planned to be run in Jan-March 2023 as drafted below__
+__The courses are planned to be run in Jan-March 2023 as sketched in this picture__
 
 
 ![Tentative schedule](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/tentativeSchedule.png)
