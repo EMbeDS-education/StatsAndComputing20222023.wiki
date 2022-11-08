@@ -5,6 +5,10 @@ __The courses are planned to be run in Jan-March 2023 as sketched in this pictur
 
 ![Tentative schedule](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/tentativeSchedule.png)
 
+--
+
+# Courses
+
 - AS: Applied Statistics. Chiara Seghieri, Gaia Bertarelli, 20h
   - 20h (14h lectures, 6h practicum), 3 weeks,	
 
@@ -16,8 +20,9 @@ __The courses are planned to be run in Jan-March 2023 as sketched in this pictur
   - Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
   - Module 2, 20h (14h lectures, 6h practicum), 3 weeks  
 
+--
 
-Tentative preliminary schedule
+# Tentative preliminary schedule
 
 __AS__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   |
