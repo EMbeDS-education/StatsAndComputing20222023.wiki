@@ -26,15 +26,15 @@ __The courses are planned to be run in Jan-March 2023 as sketched in this pictur
 __AS__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | MON | 09/01/23  | 10:00-12:00  | Introduction  |             | |
-| 2 | WED | 11/01/23  | 16:00-18:00  |               | Bertarelli  |   |
-| 3 | THU | 12/01/23  | 16:00-18:00  |               | Bertarelli  | |
-| 4 | MON | 16/01/23  | 16:00-18:00  |               | Bertarelli  | |
-| 5 | WED | 18/01/23  | 16:00-18:00  |               | Bertarelli  | |
-| 6 | FRI | 20/01/23  | 16:30-18:30  |               | Bertarelli  | |
-| 7 | MON | 23/01/23  | 16:00-18:00  |               | Seghieri  | |
-| 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri  | |
-| 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri  | |
+| 1 | MON | 09/01/23  | 10:00-12:00  | Introduction  | Seghieri    | Via Maffi, Aula EMbeDS |
+| 2 | WED | 11/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS   |
+| 3 | THU | 12/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 4 | MON | 16/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 5 | WED | 18/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 6 | FRI | 20/01/23  | 16:30-18:30  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 7 | MON | 23/01/23  | 16:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
+| 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
+| 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
 
 __PDAI 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
@@ -45,24 +45,34 @@ __PDAI 1__
 | 4 | TUE | 17/01/23  | 15:30-18:30  |   | | Sede centrale, Aula 3 |
 | 5 | FRI | 20/01/23  | 13:30-16:30  |   | | Sede centrale, Aula 3 |
 | 6 | TUE | 24/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
-| 6 | MON | 30/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
+| 7 | MON | 30/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
 
 
 
 __PDAI 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
+| 1 | FRI | 10/02/23  | 14:00-16:00  | Introduction  |             | Via Maffi, Aula EMbeDS |
+| 2 | MON | 13/02/23  | 14:00-16:00  |   |             | Via Maffi, Aula EMbeDS |
+| 3 | WED | 15/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+| 4 | FRI | 17/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+| 5 | MON | 20/02/23  | 15:00-18:00  |   | | Via Maffi, Aula EMbeDS |
+| 6 | FRI | 24/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+| 7 | MON | 27/02/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+| 8 | WED | 01/03/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
 
 
 __SLLD 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
+| 1 | FRI | 10/02/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 13/02/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 15/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 17/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | MHU | 20/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 24/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 27/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+
 
 __SLLD 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
