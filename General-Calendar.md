@@ -66,17 +66,21 @@ __SLLD 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
 | 1 | FRI | 10/02/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
-| 2 | TUE | 13/02/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
-| 3 | THU | 15/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 4 | TUE | 17/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 5 | MHU | 20/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 6 | TUE | 24/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 7 | THU | 27/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 14/02/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 16/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 21/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | MHU | 23/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 28/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 02/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
 
 
 __SLLD 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
-|   |   |   |   |   |   |   |
+| 1 | FRI | 10/03/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 14/03/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 16/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 21/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | MHU | 23/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 28/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 30/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
