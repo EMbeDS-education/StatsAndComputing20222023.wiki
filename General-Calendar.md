@@ -7,23 +7,20 @@ __The courses are planned to be run in Jan-March 2023 as sketched in this pictur
 
 ![Tentative schedule](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/tentativeSchedule.png)
 
-- AS: Applied Statistics. Chiara Seghieri, Gaia Bertarelli, 20h
-  - 20h (14h lectures, 6h practicum), 3 weeks,	
 
-- PDAI: Programming & Data Analytics & AI. Andrea Vandin, Daniele Licari, 40h
-  - Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
-  - Module 2, 20h (14h lectures, 6h practicum), 3 weeks,  
 
-- SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
-  - Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
-  - Module 2, 20h (14h lectures, 6h practicum), 3 weeks  
 
 
 
 
 # Tentative preliminary schedule
 
-__AS__
+## __AS__
+
+AS: Applied Statistics. Chiara Seghieri, Gaia Bertarelli, 20h
+- 20h (14h lectures, 6h practicum), 3 weeks,	
+
+
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
 | 1 | MON | 09/01/23  | 10:00-12:00  | Introduction  | Seghieri    | Via Maffi, Aula EMbeDS |
@@ -35,6 +32,14 @@ __AS__
 | 7 | MON | 23/01/23  | 16:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
 | 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
 | 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
+
+
+## __PDAI__
+
+PDAI: Programming & Data Analytics & AI. Andrea Vandin, Daniele Licari, 40h
+- Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
+- Module 2, 20h (14h lectures, 6h practicum), 3 weeks,  
+
 
 __PDAI 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
@@ -60,6 +65,13 @@ __PDAI 2__
 | 6 | FRI | 24/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
 | 7 | MON | 27/02/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
 | 8 | WED | 01/03/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+
+
+## __SLLD__
+
+SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
+- Module 1, 20h (14h lectures, 6h practicum), 3 weeks,  
+- Module 2, 20h (14h lectures, 6h practicum), 3 weeks  
 
 
 __SLLD 1__
