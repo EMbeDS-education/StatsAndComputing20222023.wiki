@@ -8,7 +8,6 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 
 # SYLLABUS INFORMATION
-(_as of Jan 10, 2022 –- subject to change_)
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
