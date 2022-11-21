@@ -10,7 +10,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinator**: ?? (?.?@santannapisa.it)
+**Practicum coordinator**: __[TO BE UPDATED]__ ?? (?.?@santannapisa.it)
  
 **Language**: English
 
