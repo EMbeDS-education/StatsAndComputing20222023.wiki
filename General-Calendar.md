@@ -44,27 +44,27 @@ PDAI: Programming & Data Analytics & AI. Andrea Vandin, Daniele Licari, 40h
 __PDAI 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | MON | 09/01/23  | 15:00-17:00  | Introduction  |             | Sede centrale, Aula 3 |
-| 2 | TUE | 10/01/23  | 15:30-18:30  | Data types & operations  | | Sede centrale, Aula 3 |
-| 3 | FRI | 13/01/23  | 14:00-17:00  | Collections & First taste of plots  | | Sede centrale, Aula 3 |
-| 4 | TUE | 17/01/23  | 15:30-18:30  | Control statements (if, loops) & CSV manipulation/visualization on COVID-19 data  | | Sede centrale, Aula 3 |
-| 5 | FRI | 20/01/23  | 13:30-16:30  | Functions & Application to analysis of epidemiological models  | | Sede centrale, Aula 3 |
-| 6 | TUE | 24/01/23  | 14:00-17:00  | Modules & Exceptions & OOP & Applications to betting markets (ABM models)  | | Sede centrale, Aula 3 |
-| 7 | MON | 30/01/23  | 14:00-17:00  | Advanced libraries for data manipulation/visualization (NumPy & Pandas)  | | Sede centrale, Aula 3 |
+| 1 | MON | 09/01/23  | 15:00-17:00  | Introduction <br> Console I/O & Variables  |     Vandin        | Sede centrale, Aula 3 |
+| 2 | TUE | 10/01/23  | 15:30-18:30  | Data types & operations  | Vandin | Sede centrale, Aula 3 |
+| 3 | FRI | 13/01/23  | 14:00-17:00  | Collections & First taste of plots  | Vandin | Sede centrale, Aula 3 |
+| 4 | TUE | 17/01/23  | 15:30-18:30  | Control statements (if, loops) <br> CSV manipulation of COVID-19 data  | Vandin | Sede centrale, Aula 3 |
+| 5 | FRI | 20/01/23  | 13:30-16:30  | Functions <br> Creation of wordclouds from online news  | Vandin | Sede centrale, Aula 3 |
+| 6 | TUE | 24/01/23  | 14:00-17:00  | Modules & Exceptions & OOP <br> Applications to economic ABM models  | Vandin | Sede centrale, Aula 3 |
+| 7 | MON | 30/01/23  | 14:00-17:00  | Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data  | Vandin | Sede centrale, Aula 3 |
 
 
 
 __PDAI 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | FRI | 10/02/23  | 14:00-16:00  | Introduction  |             | Via Maffi, Aula EMbeDS |
-| 2 | MON | 13/02/23  | 14:00-16:00  |   |             | Via Maffi, Aula EMbeDS |
-| 3 | WED | 15/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
-| 4 | FRI | 17/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
-| 5 | MON | 20/02/23  | 15:00-18:00  |   | | Via Maffi, Aula EMbeDS |
-| 6 | FRI | 24/02/23  | 14:00-17:00  |   | | Via Maffi, Aula EMbeDS |
-| 7 | MON | 27/02/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
-| 8 | WED | 01/03/23  | 15:00-17:00  |   | | Via Maffi, Aula EMbeDS |
+| 1 | FRI | 10/02/23  | 14:00-16:00  | Introduction  |     Vandin        | Via Maffi, Aula EMbeDS |
+| 2 | MON | 13/02/23  | 14:00-16:00  |   |  Vandin  | Via Maffi, Aula EMbeDS |
+| 3 | WED | 15/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 4 | FRI | 17/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 5 | MON | 20/02/23  | 15:00-18:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 6 | FRI | 24/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 7 | MON | 27/02/23  | 15:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 8 | WED | 01/03/23  | 15:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
 
 
 ## __SLLD__
