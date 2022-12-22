@@ -45,12 +45,12 @@ __PDAI 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
 | 1 | MON | 09/01/23  | 15:00-17:00  | Introduction  |             | Sede centrale, Aula 3 |
-| 2 | TUE | 10/01/23  | 15:30-18:30  |   | | Sede centrale, Aula 3 |
-| 3 | FRI | 13/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
-| 4 | TUE | 17/01/23  | 15:30-18:30  |   | | Sede centrale, Aula 3 |
-| 5 | FRI | 20/01/23  | 13:30-16:30  |   | | Sede centrale, Aula 3 |
-| 6 | TUE | 24/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
-| 7 | MON | 30/01/23  | 14:00-17:00  |   | | Sede centrale, Aula 3 |
+| 2 | TUE | 10/01/23  | 15:30-18:30  | Data types & operations  | | Sede centrale, Aula 3 |
+| 3 | FRI | 13/01/23  | 14:00-17:00  | Collections & First taste of plots  | | Sede centrale, Aula 3 |
+| 4 | TUE | 17/01/23  | 15:30-18:30  | Control statements (if, loops) & CSV manipulation/visualization on COVID-19 data  | | Sede centrale, Aula 3 |
+| 5 | FRI | 20/01/23  | 13:30-16:30  | Functions & Application to analysis of epidemiological models  | | Sede centrale, Aula 3 |
+| 6 | TUE | 24/01/23  | 14:00-17:00  | Modules & Exceptions & OOP & Applications to betting markets (ABM models)  | | Sede centrale, Aula 3 |
+| 7 | MON | 30/01/23  | 14:00-17:00  | Advanced libraries for data manipulation/visualization (NumPy & Pandas)  | | Sede centrale, Aula 3 |
 
 
 
