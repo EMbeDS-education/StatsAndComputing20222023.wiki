@@ -90,9 +90,9 @@ __SLLD 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
 | 1 | FRI | 10/03/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
-| 2 | TUE | 14/03/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
-| 3 | THU | 16/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 4 | TUE | 21/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 5 | MHU | 23/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 6 | TUE | 28/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 7 | THU | 30/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 14/03/23  | 14:00-17:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 16/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 21/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | MHU | 23/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 28/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 30/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
