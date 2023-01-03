@@ -49,7 +49,7 @@ __PDAI 1__
 | 3 | FRI | 13/01/23  | 14:00-17:00  | Collections & First taste of plots  | Vandin | Sede centrale, Aula 3 |
 | 4 | TUE | 17/01/23  | 15:30-18:30  | Control statements (if, loops) <br> CSV manipulation of COVID-19 data  | Vandin | Sede centrale, Aula 3 |
 | 5 | FRI | 20/01/23  | 13:30-16:30  | Functions <br> Creation of wordclouds from online news  | Vandin | Sede centrale, Aula 3 |
-| 6 | TUE | 24/01/23  | 14:00-17:00  | Modules & Exceptions & OOP <br> Applications to economic ABM models  | Vandin | Sede centrale, Aula 3 |
+| 6 | TUE | 24/01/23  | 15:30-18:30  | Modules & Exceptions & OOP <br> Applications to economic ABM models  | Vandin | Sede centrale, Aula 3 |
 | 7 | MON | 30/01/23  | 14:00-17:00  | Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data  | Vandin | Sede centrale, Aula 3 |
 
 
