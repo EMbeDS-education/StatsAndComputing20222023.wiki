@@ -11,7 +11,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Co-lecturer**: __[TO BE CONFIRMED]__ Daniele Licari (daniele.licari@santannapisa.it)
+**Co-lecturer**: (informally) Daniele Licari (daniele.licari@santannapisa.it)
 
 **Teaching Assistant**: Sima Sarv Ahrabi (Sima.SarvAhrabi@santannapisa.it)
  
