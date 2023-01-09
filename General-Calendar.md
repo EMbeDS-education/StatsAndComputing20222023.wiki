@@ -28,10 +28,10 @@ AS: Applied Statistics. Chiara Seghieri, Gaia Bertarelli, 20h
 | 3 | THU | 12/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
 | 4 | MON | 16/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
 | 5 | WED | 18/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
-| 6 | FRI | 20/01/23  | 16:30-18:30  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 6 | FRI | 20/01/23  | 16:30-18:30  |               | Seghieri  | Via Maffi, Aula EMbeDS|
 | 7 | MON | 23/01/23  | 16:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
-| 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
-| 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri  | Via Maffi, Aula EMbeDS|
+| 8 | WED | 25/01/23  | 15:00-18:00  |               | Seghieri Tortù | Via Maffi, Aula EMbeDS|
+| 9 | FRI | 27/01/23  | 15:00-18:00  |               | Seghieri Tortù | Via Maffi, Aula EMbeDS|
 
 
 ## __PDAI__
