@@ -2,8 +2,6 @@ This is the home page of the course Applied Statistics.
 
 Please use the right-sidebar to navigate the pages of interest.
 
-SYLLABUS INFORMATION**
-
 **Instructor**: 
 - Chiara Seghieri (chiara.seghieri@santannapisa.it), 
 - Gaia Bertarelli (gaia.bertarelli@santannapisa.it),
@@ -12,8 +10,6 @@ SYLLABUS INFORMATION**
 **Language**: Italian
 
 **Duration**: 20h, January 09 – January 27, 2023.
-
-**TO BE UPDATED FROM HERE ON**
 
 **Description**:  This course intends to provide a review of the elements of statistical inference when
 applied to realistic problems and real data through integration of reviewing statistical theory with
