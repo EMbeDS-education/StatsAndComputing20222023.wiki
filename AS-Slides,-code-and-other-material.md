@@ -2,7 +2,7 @@
 
 ***
 ### Introduction to R 
-* [General Introduction to R](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/AS/slides/Applied_Statistics_1.pdf)
+* [General Introduction to R](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/AS_Lecture%201_20222023_RIntro.pdf)
 
 # FROM LAST YEAR
 
