@@ -26,6 +26,7 @@ learning with a focus on interpretation of statistical results.
 
 **Materials**: Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
 library.<br/>
+Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
 Slides and other support materials for this course (together with those for _Topics in Statistical
 Learning_ by Francesca Chiaromonte, and _Introduction to Programming and Data Processing_ by
 Andrea Vandin and Daniele Licari) will be made available through this page or pages accessible from the right-sidebar.
