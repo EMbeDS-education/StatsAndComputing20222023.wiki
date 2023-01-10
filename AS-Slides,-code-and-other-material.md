@@ -1,7 +1,8 @@
 # ACADEMIC YEAR 2022/2023
 
 ***
-
+### Introduction to R 
+* [General Introduction to R](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/AS/slides/Applied_Statistics_1.pdf)
 
 # FROM LAST YEAR
 
