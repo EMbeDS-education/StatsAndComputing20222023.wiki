@@ -18,7 +18,10 @@ __The courses are planned to be run in Jan-March 2023 as sketched in this pictur
 ## __AS__
 
 AS: Applied Statistics. Chiara Seghieri, Gaia Bertarelli, 20h
-- 20h (14h lectures, 6h practicum), 3 weeks,	
+- 20h (14h lectures, 6h practicum), 3 weeks.
+
+- Wed. 11/01 and Thu. 12/01 lecture will be available also at: 
+https://santannapisa.webex.com/meet/g.bertarelli	
 
 
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
