@@ -12,3 +12,5 @@ This page collects the datasets used by one or more courses.
     - We reverted '`Gender`', '`Residence`', and '`Survived`' back to their categorical values. Think about how to preprocess them...
     - We exported it into CSV 
 - [Urban](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/datasets/urban.xlsx) ([_Description_](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/datasets/urban.docx))
+
+- [Datasets Lohr (2022)](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lohr_data.zip)
