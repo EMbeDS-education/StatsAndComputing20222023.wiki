@@ -28,7 +28,7 @@ https://santannapisa.webex.com/meet/g.bertarelli
 |---|---|---|---|---|---|---|
 | 1 | MON | 09/01/23  | 10:00-12:00  | Introduction  | Seghieri    | Via Maffi, Aula EMbeDS |
 | 2 | WED | 11/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS   |
-| 3 | THU | 12/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
+| 3 | THU | 12/01/23  | 16:15-18:15  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
 | 4 | MON | 16/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
 | 5 | WED | 18/01/23  | 16:00-18:00  |               | Bertarelli  | Via Maffi, Aula EMbeDS|
 | 6 | FRI | 20/01/23  | 16:30-18:30  |               | Seghieri  | Via Maffi, Aula EMbeDS|
