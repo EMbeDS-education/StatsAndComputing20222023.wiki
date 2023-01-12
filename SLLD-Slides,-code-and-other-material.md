@@ -52,21 +52,13 @@
 ---
 ## Projects
 ### Oral Presentations
-### Session 14:
-* Project Presentation Session I, Mon May 23, 2022, 3pm onward (EMbeDS Lab, Aula 3 Via Maffi) 
+### Session XX:
+* Project Presentation Session Y, DATE, TIMEpm onward (EMbeDS Lab, Aula 3 Via Maffi) 
 
-1. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Cignarella_Lanini_Zeppi_SDGs2021.pdf)
-2. Roberto Casaluce, Maciej Zuziak (PhD program AI & Society) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Casaluce_Zuziak_users_consumption.pdf)
-3. Sara Mazzilli (PhD program Data Science) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Mazzilli_risk_SarsCoV2.pdf)
-4. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program Econ) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Salamone_Bua_Difrancesco_world_bank.pdf)
-5. Stefania Scrofani, Caterina Manicardi e Anna Snaidero (PhD program Econ) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Manicardi_Scrofani_Snaidero_work_unionization_innovation.pdf)
-6. Pietro Carlotti, Laura Pittalis, Filippo Salmaso (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Carlotti_Pittalis_Salmaso_female_labour.pdf)
-7. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program Econ) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Orlandini_Sommariva_Tiedtke_auto_cyprus.pdf)
+1. Name Surname, Name Surname, Name Surname (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+1. Name Surname, Name Surname (PhD program AI & Society) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+1. Name Surname (PhD program Econ) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
 
-### Session 15:
-* Project Presentation Session II, Mon June 6, 2022, 5pm onward (Aula 3 Sede Centrale)
-8. Gabriele Cialdea, Leonardo Filippone e Pietro Pianini (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/Cialdea_Filippone_Pianini_California.pdf)
-9. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/DAgostino_Pasqualini_Iowa.pdf)
 
 
 **Instructions for Oral Presentations**
@@ -83,17 +75,10 @@ _Some parameters_:
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports - due on Mon June 13, 2022
+### Written Reports - due on DATE
 
-1. Tancredi Salamone, Damiano Di Francesco, Krystian Bua (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Bua_DiFrancesco_Salamone.pdf)
-2. Carlo Cignarella, Margherita Lanini, Marco Zeppi (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/CignarellaLaniniZeppi.pdf)
-3. Pietro Carlotti, Laura Pittalis, Filippo Salmaso (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Carlotti_Pittalis_Salmaso.pdf)
-4. Roberto Casaluce, Maciej Zuziak (PhD program AI & Society) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Casaluce_Zuziak.pdf)
-5. Sara Mazzilli (PhD program Data Science) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Mazzilli.pdf)
-6. Gabriele Cialdea, Leonardo Filippone, Pietro Pianini (SSSA Allievi) SLLD 1. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Cialdea_Filippone_Pianini.pdf)
-7. Bernardo D'Agostino, Mattia Pasqualini (SSSA Allievi) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/D_Agostino_Pasqualini.pdf)
-8. Stefania Scrofani, Caterina Manicardi, Anna Snaidero (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/ManicardiScrofaniSnaidero.pdf)
-9. Matteo Orlandini, Riccardo Sommariva, Julian Tiedtke (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/Orlandini_Sommariva_Tiedtke.pdf)
+1. Name Surname, Name Surname (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+
 
 
 **Instructions for Written Reports**
