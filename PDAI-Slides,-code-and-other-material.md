@@ -31,7 +31,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * Created or modified in class
         * [Collections and first taste of plots](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/03Collections_Assignments.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDA20212022_Class02.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI1_02.xlsx)
 
 ### Class 4:
 * Jupyter notebooks: 
