@@ -7,4 +7,4 @@
 2. Sampling methods for Social survey
 * [Introduction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lecture2_AS_20222023.pdf)
 * [Probability sampling designs](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lecture3_AS_20222023.pdf)
-* [SRS and Stratified Sampling usign R ](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lab16Jan2023.R)
+* [SRS and Stratified Sampling using R ](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lab16Jan2023.R)
