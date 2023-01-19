@@ -44,9 +44,8 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 
 ### Class 5:
 * Jupyter notebooks: 
-    * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/05Functions.ipynb) 
+    * [Functions](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/05Functions.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/05Functions.ipynb)
-        * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
     * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
     * Created or modified in class
