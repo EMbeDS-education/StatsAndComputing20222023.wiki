@@ -49,7 +49,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
     * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
     * Created or modified in class
-        * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
+        * [Functions](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
     <!--     * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) -->
     * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
     * Cool Assignment :sunglasses: : Reviews of The CaPythonE Restaurant [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/05Functions_TheCaPythone_Assignments.ipynb)
