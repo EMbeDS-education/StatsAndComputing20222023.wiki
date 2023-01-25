@@ -73,7 +73,8 @@ _Some parameters_:
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports DUE DATE (TBD)
+### Written Reports 
+### DUE DATE (TBD)
 
 1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
 2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
