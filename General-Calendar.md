@@ -80,22 +80,22 @@ SLLD: Statistical Learning & Large Data. Francesca Chiaromonte, 40h
 __SLLD 1__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | FRI | 10/02/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
-| 2 | TUE | 14/02/23  | 15:00-18:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
-| 3 | THU | 16/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 4 | TUE | 21/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 5 | MHU | 23/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 6 | TUE | 28/02/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 7 | THU | 02/03/23  | 15:00-18:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 1 | FRI | 10/02/23  | 16:00-18:00  | Intro, Clustering |    Chiaromonte         | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 14/02/23  | 15:00-18:00  | Clustering | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 16/02/23  | 15:00-18:00  | PCA | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 21/02/23  | 15:00-18:00  | Classification | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | THU | 23/02/23  | 15:00-18:00  | Smoothing | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 28/02/23  | 15:00-18:00  | Cross-Validation | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 02/03/23  | 15:00-18:00  | Resampling | Chiaromonte | Via Maffi, Aula EMbeDS |
 
 
 __SLLD 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | FRI | 10/03/23  | 16:00-18:00  | Introduction  |    Chiaromonte         | Via Maffi, Aula EMbeDS |
-| 2 | TUE | 14/03/23  | 14:00-17:00  |   | Chiaromonte           | Via Maffi, Aula EMbeDS |
-| 3 | THU | 16/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 4 | TUE | 21/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 5 | MHU | 23/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 6 | TUE | 28/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
-| 7 | THU | 30/03/23  | 14:00-17:00  |   | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 1 | FRI | 10/03/23  | 16:00-18:00  | Intro, Review LMs and GLMs |    Chiaromonte         | Via Maffi, Aula EMbeDS |
+| 2 | TUE | 14/03/23  | 14:00-17:00  | Ridge and LASSO | Chiaromonte           | Via Maffi, Aula EMbeDS |
+| 3 | THU | 16/03/23  | 14:00-17:00  | Feature Selection | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 4 | TUE | 21/03/23  | 14:00-17:00  | Supervised Dimension Reduction | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 5 | THU | 23/03/23  | 14:00-17:00  | Feature Screening | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 6 | TUE | 28/03/23  | 14:00-17:00  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula EMbeDS |
+| 7 | THU | 30/03/23  | 14:00-17:00  | Other Topics (or project presentations) | Chiaromonte | Via Maffi, Aula EMbeDS |
