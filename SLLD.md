@@ -36,7 +36,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 Compared to traditional courses on multivariate statistics, regression and linear/generalized linear models, the focus will be on analyzing actual datasets of interest to the students through projects and Practicum sessions associated to each lecture. 
 
 **Materials**: Our main reference texts will be 
-- _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions from the site https://www.statlearning.com/ (scroll to the bottom). There are also numerous publicly available MOOC materials associated with this textbook, some from the authors themselves, see for instance: 
+- _An Introduction to Statistical Learning – with Applications in R_ (James, Witten, Hastie, Tibshirani; Springer 1st ed. 2013, 2nd ed. 2021). Copies of the book are available at the SSSA library, but you can download pdf versions from the site https://www.statlearning.com/ (scroll to the bottom). For those who may be interested, the 2nd edition of the book, comprising additional topics and materials is available through the same site. There are also numerous publicly available MOOC materials associated with the textbook, some from the authors themselves, see for instance: 
   * http://www-bcf.usc.edu/~gareth/ISL/
   * http://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/   
   * https://www.r-bloggers.com/in-depth-introduction-to-machine-learning-in-15-hours-of-expert-videos/ 
@@ -45,7 +45,7 @@ Compared to traditional courses on multivariate statistics, regression and linea
 We will employ **R** as the statistical software of choice for the course. For information and free downloads see: 
 * https://www.r-project.org/ , https://cran.r-project.org/  
 
-Slides and other support materials for this course (together with those for Applied Statistics by Chiara Seghieri, and Programming and Data Analytics by Andrea Vandin and Daniele Licari) will be made available through this GitHub Wiki.
+Slides and other support materials for the course will be made available through this GitHub Wiki.
 
 **Evaluation**: Evaluation will be based on project presentations and written reports to be held/handed in at the end of the course. Each project will revolve around a dataset, to which students will apply techniques and approaches described during the course – thus building an overall analysis to be summarized in the final presentation and report. Ideally, students will work on datasets of their own choice. These could be related to their own research, or selected from public sources, see for instance:
 * [Compilation of data sources by R.H. Lock](http://myslu.stlawu.edu/~rlock/data2016.html) 
@@ -54,12 +54,10 @@ Slides and other support materials for this course (together with those for Appl
 * [AWS public data sets (Amazon)](https://aws.amazon.com/public-datasets/) 
 * [Italian Covid-19 data (Protezione Civile)](https://opendatadpc.maps.arcgis.com/apps/opsdashboard/index.html#/b0c68bce2cce478eaac82fe38d4138b1)
 
-_Note 1: given the complexities of working in groups in a blended course (see below), we will assume by default that students will work on individual projects. However, groups (and group projects) can be arranged._
+_Note 1: projects can be individual, or group-based, depending on interests and background of the students attending each module. Details will be determined and groups will be formed at the beginning of the course._
 
-_Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports at the end of Module 2._ 
+_Note 2: Students attending only Module 1 or only Module 2 will still present their projects and hand in their written reports during a joint session to be scheduled at the end of Module 2 or slightly thereafter._ 
 
-**Attendance**: __[TO BE UPDATED]__ The course will be given in blended mode using the rooms specified in the general calendar as well as remotely through a [Teams group](https://teams.microsoft.com/l/team/19%3a5NU0UUakvP34MwHsopHbmsq1aRWc1ZATqz64mA90A8I1%40thread.tacv2/conversations?groupId=e71e11d7-4fbc-4d96-b569-b90c0cdbf9e9&tenantId=d97360e3-138d-4b5f-956f-a646c364a01e).
-Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). For them, the two modules of the course are also accessible through the School's Moodle platform.
-All other students are welcome both in the classroom (if seats are available), or remotely.  
+**Attendance**: The course will be offered in person (see rooms specified in the general calendar), possibly with an option for remote attendance through WebEx or Teams for students who may not be able to participate in person. Details on remote attendance will also be determined and announced at the beginning of the course. Allievi Ordinari of Scuola Superiore Sant'Anna are required to attend in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project).  
 
 **Prerequisites**: A working knowledge of basic statistical inference procedures (point estimation, confidence intervals, testing) and linear and generalized linear models. Such a working knowledge can be obtained, or refreshed, through the course Applied Statistics offered by Chiara Seghieri and Gaia Bertarelli. 
