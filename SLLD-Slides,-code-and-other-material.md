@@ -52,14 +52,12 @@
 ---
 ## Projects
 ### Oral Presentations
-### Session XX:
-* Project Presentation Session Y, DATE, TIMEpm onward (EMbeDS Lab, Aula 3 Via Maffi) 
+### Session DATE, TIME, LOCATION (TBD)
 
-1. Name Surname, Name Surname, Name Surname (SSSA Allievi) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
-1. Name Surname, Name Surname (PhD program AI & Society) SLLD 1. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
-1. Name Surname (PhD program Econ) SLLD 1 and SLLD 2. [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
-
-
+1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+... etc.
 
 **Instructions for Oral Presentations**
 
@@ -75,11 +73,12 @@ _Some parameters_:
 * If you are working in a group, members should alternate speaking.
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
-### Written Reports - due on DATE
+### Written Reports DUE DATE (TBD)
 
-1. Name Surname, Name Surname (PhD program Econ) SLLD 1 and SLLD 2. [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
-
-
+1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+... etc.
 
 **Instructions for Written Reports**
 
