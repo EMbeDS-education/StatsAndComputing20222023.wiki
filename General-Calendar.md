@@ -60,14 +60,16 @@ __PDAI 1__
 __PDAI 2__
 | Class| Day  | Date   | Time  | Topic   | Lecturer   | Location |
 |---|---|---|---|---|---|---|
-| 1 | FRI | 10/02/23  | 14:00-16:00  | Introduction  |     Vandin        | Via Maffi, Aula EMbeDS |
-| 2 | MON | 13/02/23  | 14:00-16:00  |   |  Vandin  | Via Maffi, Aula EMbeDS |
-| 3 | WED | 15/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
-| 4 | FRI | 17/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
-| 5 | MON | 20/02/23  | 15:00-18:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
-| 6 | FRI | 24/02/23  | 14:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
-| 7 | MON | 27/02/23  | 15:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
-| 8 | WED | 01/03/23  | 15:00-17:00  |   |  Vandin | Via Maffi, Aula EMbeDS |
+| 1 | FRI | 10/02/23  | 14:00-16:00  | Intro & Libraries for Data Manipulation  |     Vandin        | Via Maffi, Aula EMbeDS |
+| 2 | MON | 13/02/23  | 14:00-16:00  | Libraries for Data Manipulation  |  Vandin  | Via Maffi, Aula EMbeDS |
+| 3 | WED | 15/02/23  | 14:00-17:00  | Libraries for Data Manipulation & EDA  |  Vandin | Via Maffi, Aula EMbeDS |
+| | | | | | | |
+| 4 | FRI | 17/02/23  | 14:00-17:00  | PreProcessing & EDA  |  Vandin | Via Maffi, Aula EMbeDS |
+| 5 | MON | 20/02/23  | 15:00-18:00  | Unsupervised ML  |  Vandin | Via Maffi, Aula EMbeDS |
+| 6 | FRI | 24/02/23  | 14:00-17:00  | Supervised ML  |  Vandin | Via Maffi, Aula EMbeDS |
+| | | | | | | |
+| 7 | MON | 27/02/23  | 15:00-17:00  | KNIME Graphical Programming Language   |  Vandin | Via Maffi, Aula EMbeDS |
+| 8 | WED | 01/03/23  | 15:00-17:00  | Process-oriented Data Science  |  Vandin | Via Maffi, Aula EMbeDS |
 
 
 ## __SLLD__
