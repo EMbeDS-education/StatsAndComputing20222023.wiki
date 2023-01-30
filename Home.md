@@ -15,8 +15,8 @@ You can click on the links below, or use the ones in the right-sidebar
 
 ---
 ## Disclaimer:
-* Allievi Ordinari of the SSSA School should attend the course in presence unless not explicitly justified (e.g., if abroad due to Erasmus)
+* Allievi Ordinari of the SSSA School should attend the course in presence unless explicitly justified (e.g., if abroad due to Erasmus)
 * We will perform SLLD and PDAI in blended mode with students attending
   * In presence, in reserved classrooms (see General Calendar)
-  * Remotely, using WebEx or Teams
+  * Remotely, using WebEx or Teams (as needed)
 * Please find more information in the specific page of each course
