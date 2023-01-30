@@ -1,6 +1,6 @@
 This is the home page of the course **Statistical Learning & Large Data**, Modules 1 and 2.
 
-The right-sidebar can be used to navigate pages related to the course, e.g., to consult the calendar, access example datasets, reserve a classroom seat and mark attendance, and retrieve slides, code and materials for our Lectures and Practicum sessions.
+The right-sidebar can be used to navigate pages related to the course, e.g., to consult the calendar, access example datasets, retrieve slides, code and materials for our Lectures and Practicum sessions.
 
 
 ***
@@ -10,7 +10,7 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Instructor**: Francesca Chiaromonte (francesca.chiaromonte@santannapisa.it)
 
-**Practicum coordinator**: __[TO BE UPDATED]__ ?? (?.?@santannapisa.it)
+**Practicum coordinators**: Simone Tonini (simone.tonini@santannapisa.it) and Lorenzo Testa (lorenzo.testa@santannapisa.it)
  
 **Language**: English
 
