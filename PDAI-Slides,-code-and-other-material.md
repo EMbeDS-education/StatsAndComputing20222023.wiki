@@ -78,6 +78,7 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/07NumPy_Pandas.ipynb)
     * Created or modified in class
         * [Advanced Libraries for data manipulation/visualization. NumPy & Pandas](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/PDAI/jupyter/jupyterNotebooks/in_class_07NumPy_Pandas.ipynb) 
+* [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI1_06.xlsx)
     
 <!--  * Assignments [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/assignments/07NumPy_Pandas_Assignments.ipynb)-->
 * [Results of the Kahoot](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDA20202021_Classes05_06.xlsx)
