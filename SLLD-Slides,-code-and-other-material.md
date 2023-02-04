@@ -1,4 +1,7 @@
 ## Module 1
+
+_Note_: Materials for each Practicum will be uploaded right before the corresponding lecture.
+
 ### Lecture 1 and 2: 
 * [Clustering Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/SLLD/slides/1_Clustering_Outline.pdf)
 * [Clustering Practicum](https://github.com/EMbeDS-education/StatsAndComputing20222023/tree/main/SLLD/practicum/clustering)
