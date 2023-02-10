@@ -16,5 +16,5 @@
 * [Applied Statistics (prof. Seghieri)](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/2_AS.pdf)
 * [CLT DO FILE](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/CLT.do)
 * [WVS DATA ANALYSIS](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/CLT.do)
-### 
+### Exam tips
 * [Possible datasets for exams](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Datasets_Esame.pptx)
