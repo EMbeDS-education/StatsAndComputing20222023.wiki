@@ -18,4 +18,4 @@
 * [WVS DATA ANALYSIS](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/CLT.do)
 ### Final Exam
 * [Final Assignment](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/EsameFinale.pptx)
-* [Possible datasets for exams](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Datasets_Esame.pptx)
+* [Possible datasets for final exam](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Datasets_Esame.pptx)
