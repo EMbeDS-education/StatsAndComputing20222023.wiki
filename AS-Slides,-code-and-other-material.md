@@ -5,7 +5,7 @@
 1. Brief Introduction to R software
 * [General Introduction to R](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/AS_Lecture%201_20222023_RIntro.pdf)
 ### Sampling methods for Social survey (Bertarelli)
-2. Sampling methods for Social survey
+2. Sampling methods for social survey
 * [Introduction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lecture2_AS_20222023.pdf)
 * [Probability sampling designs](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lecture3_AS_20222023.pdf)
 * [SRS and Stratified Sampling using R ](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/AS/slides/Lab16Jan2023.R)
