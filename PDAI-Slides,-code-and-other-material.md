@@ -105,7 +105,8 @@ Images, CSV files and other files necessary in some of the notebooks
 
 * Results of the Kahoot
   - [Preliminary done in class 1](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_00.xlsx)
-  - [Done in class 2](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_01.xlsx)
+  - [Numpy - Done in class 2](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_01.xlsx)
+  - [Pandas - Done in class 4](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_0203.xlsx)
 
 
 ### Class 4-6: 
