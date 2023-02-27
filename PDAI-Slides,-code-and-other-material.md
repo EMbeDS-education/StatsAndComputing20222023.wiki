@@ -110,10 +110,14 @@ Images, CSV files and other files necessary in some of the notebooks
 
 
 ### Class 4-6: 
+- Kahoot results
+  - [Kahoot on Preprocessing and EDA](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_04.xlsx)
+  - [Kahoot on Unsupervised learning](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_05.xlsx)
+  - [Kahoot on Supervised learning](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_06.xlsx)
+
 - Jupyter notebooks: 
   - [BreastCancer 1: Preprocessing and EDA & Project work](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/M2_04BreastCancer_Preprocessing.ipynb)
-     * [Kahoot on Preprocessing and EDA](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/kahoot/PDAI2_04.xlsx)
 
   - [BreastCancer 2: Unsupervised ML & Project work](https://github.com/EMbeDS-education/StatsAndComputing20222023/raw/main/PDAI/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/StatsAndComputing20222023/blob/main/PDAI/jupyter/jupyterNotebooks/M2_05BreastCancer_Unsupervised.ipynb)
