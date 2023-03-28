@@ -51,6 +51,9 @@ _Note_: Materials for each Practicum will be uploaded right before the correspon
 ### Lecture 13:
 * [Subsampling, Partitioning and Rebalancing Outline](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/SLLD/slides/12_Subsampling_Partitioning_and_Rebalancing_Outline.pdf) 
 
+### Lecture 14:
+* [Reducing, Selecting and Leveraging Structure](https://raw.githubusercontent.com/EMbeDS-education/StatsAndComputing20222023/main/SLLD/slides/Reducing_Selecting_Leveraging_Structure.pdf) 
+
 
 ---
 ## Projects
