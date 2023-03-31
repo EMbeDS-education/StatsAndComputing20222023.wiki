@@ -1,8 +1,8 @@
-This is the home page of the course Applied Statistics.
+This is the home page of the course **Applied Statistics**.
 
 Please use the right-sidebar to navigate the pages of interest.
 
-**Instructor**: 
+**Instructors**: 
 - Chiara Seghieri (chiara.seghieri@santannapisa.it), 
 - Gaia Bertarelli (gaia.bertarelli@santannapisa.it),
 - Costanza Tortù (costanza.tortu@santannapisa.it)
@@ -11,25 +11,23 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Duration**: 20h, January 09 – January 27, 2023.
 
-**Description**:  This course intends to provide a review of the elements of statistical inference when
-applied to realistic problems and real data through integration of reviewing statistical theory with
-teaching data processing and analysis using STATA Software. An introduction to R software will be also provided. 
+**Description**:  This course will provide a review of the basic elements of statistical inference as
+applied to realistic problems and real data -- integrating the presentation of statistical theory with
+practice in data processing and analysis using the STATA Software. An introduction to the R software will be also provided. 
 The content will include topics selected from the following areas:
 
 - Planning a quantitative research study &amp; descriptive statistics
-- Point estimate, Confidence Intervals and Hypothesis Testing
+- Point estimates, confidence intervals and hypothesis testing
 - Linear regression
 - Introduction to the Generalized Linear Model with binary outcome
 
-Compared to traditional courses on Statistics, this course provides a practically oriented approach to
+Compared to traditional courses on Statistics, this course will provide a practically oriented approach to
 learning with a focus on interpretation of statistical results.
 
 **Materials**: Statistics / David Freedman Robert Pisani (et Al.), a copy is available at the Sant’Anna
 library.<br/>
 Lohr, S. L. (2021). Sampling: design and analysis. Chapman and Hall/CRC.<br/>
-Slides and other support materials for this course (together with those for _Topics in Statistical
-Learning_ by Francesca Chiaromonte, and _Introduction to Programming and Data Processing_ by
-Andrea Vandin and Daniele Licari) will be made available through this page or pages accessible from the right-sidebar.
+Slides and other support materials for this course will be made available through this repository; see links in the right-sidebar.
 
 **Attendance**:
 We expect lectures and Practicum sessions to be held in presence.
