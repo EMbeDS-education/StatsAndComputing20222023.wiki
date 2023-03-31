@@ -9,14 +9,14 @@ Target audience:
 You can click on the links below, or use the ones in the right-sidebar
 - [Applied Statistics](https://github.com/EMbeDS-education/StatsAndComputing20222023/wiki/AS)
 - [Statistical Learning and Large Data](https://github.com/EMbeDS-education/StatsAndComputing20222023/wiki/SLLD)
-- [Programming and Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20222023/wiki/PDAI)
+- [Programming, Data Analytics and AI](https://github.com/EMbeDS-education/StatsAndComputing20222023/wiki/PDAI)
 
 
 
 ---
 ## Disclaimer:
-* Allievi Ordinari of the SSSA School should attend the course in presence unless explicitly justified (e.g., if abroad due to Erasmus)
-* We will perform SLLD and PDAI in blended mode with students attending
+* Allievi Ordinari of the SSSA School should attend courses in presence unless explicitly justified (e.g., if abroad due to Erasmus)
+* We will offer SLLD and PDAI in blended mode with students attending
   * In presence, in reserved classrooms (see General Calendar)
   * Remotely, using WebEx or Teams (as needed)
 * Please find more information in the specific page of each course
