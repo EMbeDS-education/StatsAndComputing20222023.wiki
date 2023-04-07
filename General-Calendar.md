@@ -101,3 +101,8 @@ __SLLD 2__
 | 5 | THU | 23/03/23  | 14:00-17:00  | Feature Screening | Chiaromonte | Via Maffi, Aula EMbeDS |
 | 6 | TUE | 28/03/23  | 14:00-17:00  | Subsampling, Partitioning and Rebalancing | Chiaromonte | Via Maffi, Aula EMbeDS |
 | 7 | THU | 30/03/23  | 14:00-17:00  | Other Topics (or project presentations) | Chiaromonte | Via Maffi, Aula EMbeDS |
+
+In addition to the above lecture and practicum sessions, there will be:
+- Two __online sessions__ to discuss work on the projects (3:30--5:30pm on Tue Apr 18 and Tue May 2, 2023)
+- A final __project presentation session__ (3:00--8:00pm on Wed May 17, 2023) to be held in Aula EMbeDS.
+
