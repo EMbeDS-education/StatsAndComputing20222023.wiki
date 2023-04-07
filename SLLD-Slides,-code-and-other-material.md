@@ -57,8 +57,8 @@ _Note_: Materials for each Practicum will be uploaded right before the correspon
 
 ---
 ## Projects
-### Oral Presentations
-### Session DATE, TIME, LOCATION (TBD)
+### Oral Presentations Session
+### Wed May 17, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
 
 1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
 2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
@@ -80,7 +80,7 @@ _Some parameters_:
 * Rehearse your presentation to make sure that it fits in the allotted time (and, if you are working in a group, that the transitions between members are smooth).
 
 ### Written Reports 
-### DUE DATE (TBD)
+### DUE DATE: Fri May 19, 2023 
 
 1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
 2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
