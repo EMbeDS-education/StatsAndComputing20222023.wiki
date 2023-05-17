@@ -1,6 +1,6 @@
 This website collects materials from three courses on _Statistics, Statistical Learning, Computing and Data Analytics_ offered at the Sant'Anna School of Advanced Studies for the academic year 2022/2023
 
-These courses provide skills and notions critical for the research promoted by [EMbeDS](https://www.embeds.santannapisa.it/).
+These courses provide skills and notions critical for the research promoted by L'[EMbeDS](https://www.embeds.santannapisa.it/).
 
 Target audience:
 - The principal target audience for these courses are the allievi ordinari of the Sant’Anna School. However, the courses are open to all interested students – including BS and MSc level students from other academic institutions in the Pisan area.
