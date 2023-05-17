@@ -57,12 +57,18 @@ _Note_: Materials for each Practicum will be uploaded right before the correspon
 
 ---
 ## Projects
-### Oral Presentations Session
+### Oral Presentations Sessions
 ### Wed May 17, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
 
-1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (SSSA and SNS Allieve). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_ofIncome_mobility_in_Italy.pdf)
+1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_ofIncome_mobility_in_Italy.pdf)
 2. Irene Dini (PhD program AI & Society). SLLD 1 & 2. [A sad study on what’s inside Neural Language Models](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_sad_study_on_what_is_inside_Neural_Language_Models.pdf)
 3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+... etc.
+
+### Wed June 14, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
+
+1. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
 ... etc.
 
 **Instructions for Oral Presentations**
