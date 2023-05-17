@@ -93,6 +93,12 @@ _Some parameters_:
 3. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
 ... etc.
 
+### DUE DATE: Fri June 16, 2023 
+
+1. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+... etc.
+
 **Instructions for Written Reports**
 
 Loosely follow the format of a short journal article. Prepare the report including:
