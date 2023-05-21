@@ -89,10 +89,6 @@ _Some parameters_:
 ### Written Reports 
 ### DUE DATE: Fri May 19, 2023 
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
-... etc.
-
 1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/a_supervised_learning_assessment_of_income_mobility_in_Italy_Boiago_Ferrara_Mariani_Sammarini.pdf)
 2. Group: Davide Bacigalupi, Matteo Delle Luche, Gabriele Mole', Camilla Pelosi (Allieve/i, SSSA). SLLD 1. [Income mobility within Italian households: an exploratory study on children's income decile prediction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/income_mobility_within_Italian_households_DalleLuche_Bacigalupi_Mole_Pelosi.pdf)
 3. Luca Carmisciano (PhD program AI & Society). SLLD 1 & 2. [Adverse outcomes following TAVR](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
