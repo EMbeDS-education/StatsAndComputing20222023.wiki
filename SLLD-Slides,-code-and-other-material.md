@@ -60,7 +60,7 @@ _Note_: Materials for each Practicum will be uploaded right before the correspon
 ### Oral Presentations Sessions
 ### Wed May 17, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
 
-1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_ofIncome_mobility_in_Italy.pdf)
+1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_of_income_mobility_in_Italy_new.pdf)
 2. Group: Davide Bacigalupi, Matteo Delle Luche, Gabriele Mole', Camilla Pelosi (Allieve/i, SSSA). SLLD 1. [Income mobility within Italian households: an exploratory study on children's income decile prediction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/income_mobility_within_Italian_households.pdf)
 3. Luca Carmisciano (PhD program AI & Society). SLLD 1 & 2. [Adverse outcomes following TAVR](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/adverse_outcomes_TAVR.pdf)
 4. Irene Dini (PhD program AI & Society). SLLD 1 & 2. [A sad study on what’s inside Neural Language Models](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_sad_study_on_what_is_inside_Neural_Language_Models.pdf)
@@ -92,6 +92,12 @@ _Some parameters_:
 1. Group: Name Surname, Name Surname, Name Surname (e.g., SSSA Allievi). Modules covered (e.g., SLLD 1). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
 2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program AI & Society). Modules covered (e.g., SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
 ... etc.
+
+1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/a_supervised_learning_assessment_of_income_mobility_in_Italy_Boiago_Ferrara_Mariani_Sammarini.pdf)
+2. Group: Davide Bacigalupi, Matteo Delle Luche, Gabriele Mole', Camilla Pelosi (Allieve/i, SSSA). SLLD 1. [Income mobility within Italian households: an exploratory study on children's income decile prediction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/income_mobility_within_Italian_households_DalleLuche_Bacigalupi_Mole_Pelosi.pdf)
+3. Luca Carmisciano (PhD program AI & Society). SLLD 1 & 2. [Adverse outcomes following TAVR](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
+4. Irene Dini (PhD program AI & Society). SLLD 1 & 2. [A sad study on what’s inside Neural Language Models](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/a_sad_study_on_what_is_inside_Neural_Language_Models_Dini.pdf)
+5. Daniele Lotito (PhD program AI & Society). SLLD 1 & 2. [Understanding diabetes datasets: a comparative analysis](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/understanding_diabetes_datasets_a_comparative_analysis_Lotito.pdf), [R notebook](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/R_notebook_Lotito.qmd)
 
 ### DUE DATE: Fri June 16, 2023 
 
