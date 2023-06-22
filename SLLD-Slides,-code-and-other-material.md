@@ -60,17 +60,16 @@ _Note_: Materials for each Practicum will be uploaded right before the correspon
 ### Oral Presentations Sessions
 ### Wed May 17, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
 
-1. Group: Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_of_income_mobility_in_Italy_new.pdf)
-2. Group: Davide Bacigalupi, Matteo Delle Luche, Gabriele Mole', Camilla Pelosi (Allieve/i, SSSA). SLLD 1. [Income mobility within Italian households: an exploratory study on children's income decile prediction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/income_mobility_within_Italian_households.pdf)
+1. Luna Boiago, Chiara Ferrara, Mariachiara Mariani, Anita Sammarini (Allieve, SSSA and SNS). SLLD 1 & 2. [A supervised learning assessment of income mobility in Italy](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_supervised_learning_assessment_of_income_mobility_in_Italy_new.pdf)
+2. Davide Bacigalupi, Matteo Delle Luche, Gabriele Mole', Camilla Pelosi (Allieve/i, SSSA). SLLD 1. [Income mobility within Italian households: an exploratory study on children's income decile prediction](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/income_mobility_within_Italian_households.pdf)
 3. Luca Carmisciano (PhD program AI & Society). SLLD 1 & 2. [Adverse outcomes following TAVR](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/adverse_outcomes_TAVR.pdf)
 4. Irene Dini (PhD program AI & Society). SLLD 1 & 2. [A sad study on what’s inside Neural Language Models](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/a_sad_study_on_what_is_inside_Neural_Language_Models.pdf)
 5. Daniele Lotito (PhD program AI & Society). SLLD 1 & 2. [Understanding diabetes datasets: a comparative analysis](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/understanding_diabetes_datasets_a_comparative_analysis.pdf)
 
 ### Wed June 14, 2023, 3:00-8:00pm, L'EMbeDS Lab (Aula 3, Via Maffi)
 
-1. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Presentation](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/file_name.pdf)
-... etc.
+1. Stefano Azzolina, Davide Usula (PhD program Econ). SLLD 1 & SLLD 2. [Who is gonna win the Amazon BuyBox?](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/who_is_gonna_win_the_amazon_buybox.pdf)
+2. Corentin Lobet (PhD program Econ). SLLD 1 & SLLD 2. [Parkinson’s Disease Prognostic](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/projects/parkinson_disease_prognostic.pdf)
 
 **Instructions for Oral Presentations**
 
@@ -94,12 +93,6 @@ _Some parameters_:
 3. Luca Carmisciano (PhD program AI & Society). SLLD 1 & 2. [Adverse outcomes following TAVR](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/adverse_outcomes_TAVR_Carmisciano.pdf)
 4. Irene Dini (PhD program AI & Society). SLLD 1 & 2. [A sad study on what’s inside Neural Language Models](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/a_sad_study_on_what_is_inside_Neural_Language_Models_Dini.pdf)
 5. Daniele Lotito (PhD program AI & Society). SLLD 1 & 2. [Understanding diabetes datasets: a comparative analysis](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/understanding_diabetes_datasets_a_comparative_analysis_Lotito.pdf), [R notebook](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/R_notebook_Lotito.qmd)
-
-### DUE DATE: Fri June 16, 2023 
-
-1. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
-2. Group: Name Surname, Name Surname, Name Surname (e.g., PhD program Econ). Modules covered (e.g., SLLD 1 and SLLD 2). [Report](https://github.com/EMbeDS-education/StatsAndComputing20222023/blob/main/SLLD/reports/file_name.pdf)
-... etc.
 
 **Instructions for Written Reports**
 
